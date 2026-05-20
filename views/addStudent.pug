@@ -1,0 +1,22 @@
+extends layout
+
+block content
+
+  h1 Add Student
+
+  .form-card
+
+    form(action='/add', method='POST')
+
+      label Name
+      input(type='text', name='name', placeholder='Enter student name', required)
+
+      label Course
+      input(type='text', name='course', placeholder='Enter course', required)
+
+      label Marks
+      input(type='number', name='marks', placeholder='Enter marks', required)
+
+      button.btn.submit-btn(type='submit')
+        i(class="fa-solid fa-plus")
+        |  Add Student
